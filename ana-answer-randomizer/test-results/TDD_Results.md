@@ -42,13 +42,9 @@ This placeholder allows the project to compile while the tests expose the missin
 **Actual Test Results:**
 
 - Tests run: 4
-
 - Failures: 2
-
 - Errors: 1
-
 - Skipped: 0
-
 - Build result: BUILD FAILURE
 
 **Observed issues:**
