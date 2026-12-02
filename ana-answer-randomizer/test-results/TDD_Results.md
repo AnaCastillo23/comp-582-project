@@ -63,17 +63,27 @@ This placeholder allows the project to compile while the tests expose the missin
 
 ### Stage 2: GREEN – Implementing the Function
 
-The next step is to implement `randomizeAnswers()` using Java's `Collections.shuffle()` method.
+After identifying the problems in the RED stage, the randomizeAnswers() function was implemented using Java's Collections.shuffle() method.
 
-The implementation will:
+The implementation includes:
 
-- Reject null input.
-- Reject lists containing fewer than two answers.
-- Create a copy of the original answer list.
-- Shuffle the copied list.
-- Return the shuffled list.
+- Input validation to reject null lists.
+- Input validation to reject lists containing fewer than two answers.
+- Creation of a copy of the original answer list.
+- Shuffling of the copied list using Collections.shuffle().
+- Returning the shuffled list without modifying the original.
 
-**Expected result:** All four unit tests should pass after implementation.
+The tests were executed again using mvn test.
+
+**Actual result:**
+
+- Tests run: 4
+- Failures: 0
+- Errors: 0
+- Skipped: 0
+- Build result: BUILD SUCCESS
+
+**Outcome:** All four unit tests passed. The implementation successfully addressed the issues identified during the RED stage.
 
 ### Stage 3: REFACTOR – Reviewing the Code
 
