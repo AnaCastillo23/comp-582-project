@@ -1,8 +1,11 @@
-/*
- * This program randomizes the order of multiple-choice
- * answers for a quiz. It preserves all original answer
- * choices and returns them in a shuffled order.
- * Unit tests verify answer preservation and error handling.
+
+/**
+ * Returns a shuffled copy of the provided answer choices.
+ *
+ * @param answers the original answer choices
+ * @return a new list containing the shuffled answers
+ * @throws IllegalArgumentException if the list is null
+ * or contains fewer than two answers
  */
 
 import java.util.ArrayList;
@@ -18,9 +21,9 @@ public class AnswerRandomizer {
                     "At least two answer choices are required.");
         }
 
-        List<String> randomized = new ArrayList<>(answers);
-        Collections.shuffle(randomized);
+        List<String> shuffledAnswers = new ArrayList<>(answers);
+        Collections.shuffle(shuffledAnswers);
 
-        return randomized;
+        return shuffledAnswers;
     }
 }

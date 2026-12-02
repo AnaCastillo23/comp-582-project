@@ -85,16 +85,30 @@ The tests were executed again using mvn test.
 
 **Outcome:** All four unit tests passed. The implementation successfully addressed the issues identified during the RED stage.
 
-### Stage 3: REFACTOR – Reviewing the Code
+### Stage 3: REFACTOR – Reviewing and Improving the Code
 
-After all tests pass, the implementation will be reviewed for readability, organization, and unnecessary code.
+After successfully passing all four unit tests, the implementation was reviewed to improve code readability and documentation.
 
-The tests will be executed again to confirm that improvements do not break existing functionality.
+The following improvements were made:
 
-**Expected result:** All four unit tests continue to pass after refactoring.
+- Added JavaDoc documentation describing the method, its parameters, return value, and exception handling.
+- Renamed the randomized variable to shuffledAnswers to make its purpose clearer.
+- Kept the existing input validation and shuffling functionality unchanged.
+
+The tests were executed again using mvn test to verify that the improvements did not affect the program's behavior.
+
+**Actual result:**
+
+- Tests run: 4
+- Failures: 0
+- Errors: 0
+- Skipped: 0
+- Build result: BUILD SUCCESS
 
 ## 5. Final Outcome
 
 The goal of this task is to create a reusable answer-randomization function that preserves all answer choices, including duplicates, while protecting the original list and handling invalid input.
 
 The completed implementation and its four JUnit tests will become part of the Automatic Quiz Generation project's unit-testing harness.
+
+The refactoring improved code readability and documentation while preserving the original functionality. All four unit tests continued to pass.
