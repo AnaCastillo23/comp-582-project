@@ -1,0 +1,90 @@
+# TDD Results – Answer Randomizer
+
+## 1. User Story
+
+**As an exam proctor,** I want the system to randomize the order of multiple-choice answer options for each test-taker so that students cannot share answers based on answer positions.
+
+## 2. Task
+
+**Task: Implement the `randomizeAnswers()` function.**
+
+The function receives a list of multiple-choice answers and returns a shuffled copy of that list. It must preserve every answer, including duplicate choices, without modifying the original list. It must also handle invalid input, such as null lists or lists containing fewer than two answers.
+
+## 3. Unit Tests
+
+The `AnswerRandomizerTest.java` file contains four test methods:
+
+| Test method                                 | Purpose                                                                      |
+| ------------------------------------------- | ---------------------------------------------------------------------------- |
+| `preservesEveryAnswerIncludingDuplicates()` | Verifies that all answers are preserved, including duplicates.               |
+| `doesNotModifyOriginalAnswers()`            | Ensures the original list remains unchanged and a separate list is returned. |
+| `rejectsNullAnswers()`                      | Checks that null input throws an `IllegalArgumentException`.                 |
+| `rejectsFewerThanTwoAnswers()`              | Checks that empty lists and lists containing only one answer are rejected.   |
+
+A helper method, `answerCounts()`, compares the number of occurrences of each answer to ensure duplicates are preserved.
+
+## 4. Red-Green-Refactor Process
+
+### Stage 1: RED – Writing the Tests
+
+Four JUnit tests were created before implementing the answer-randomization functionality.
+
+The `AnswerRandomizer.java` file currently contains a placeholder implementation:
+
+```java
+public List<String> randomizeAnswers(List<String> answers) {
+    return null;
+}
+```
+
+This placeholder allows the project to compile while the tests expose the missing functionality. The tests were executed using the Maven command mvn test.
+
+**Actual Test Results:**
+
+- Tests run: 4
+
+- Failures: 2
+
+- Errors: 1
+
+- Skipped: 0
+
+- Build result: BUILD FAILURE
+
+**Observed issues:**
+
+- The null-input test failed because the method did not throw the expected IllegalArgumentException.
+
+- The answer-preservation test encountered a NullPointerException because the method returned null.
+
+- The test output demonstrated that the required functionality and input validation were not yet implemented.
+
+**Outcome:** The RED stage successfully demonstrated that the unit tests identify missing functionality in the initial implementation.
+
+### Stage 2: GREEN – Implementing the Function
+
+The next step is to implement `randomizeAnswers()` using Java's `Collections.shuffle()` method.
+
+The implementation will:
+
+- Reject null input.
+- Reject lists containing fewer than two answers.
+- Create a copy of the original answer list.
+- Shuffle the copied list.
+- Return the shuffled list.
+
+**Expected result:** All four unit tests should pass after implementation.
+
+### Stage 3: REFACTOR – Reviewing the Code
+
+After all tests pass, the implementation will be reviewed for readability, organization, and unnecessary code.
+
+The tests will be executed again to confirm that improvements do not break existing functionality.
+
+**Expected result:** All four unit tests continue to pass after refactoring.
+
+## 5. Final Outcome
+
+The goal of this task is to create a reusable answer-randomization function that preserves all answer choices, including duplicates, while protecting the original list and handling invalid input.
+
+The completed implementation and its four JUnit tests will become part of the Automatic Quiz Generation project's unit-testing harness.

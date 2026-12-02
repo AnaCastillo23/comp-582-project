@@ -1,0 +1,34 @@
+-------------------------------------------------------------------------------
+Test set: AnswerRandomizerTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 2, Errors: 1, Skipped: 0, Time elapsed: 0.084 s <<< FAILURE! -- in AnswerRandomizerTest
+AnswerRandomizerTest.preservesEveryAnswerIncludingDuplicates -- Time elapsed: 0.031 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "java.util.List.iterator()" because "answers" is null
+	at AnswerRandomizerTest.answerCounts(AnswerRandomizerTest.java:50)
+	at AnswerRandomizerTest.preservesEveryAnswerIncludingDuplicates(AnswerRandomizerTest.java:20)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+AnswerRandomizerTest.rejectsNullAnswers -- Time elapsed: 0.011 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:73)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3115)
+	at AnswerRandomizerTest.rejectsNullAnswers(AnswerRandomizerTest.java:36)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+AnswerRandomizerTest.rejectsFewerThanTwoAnswers -- Time elapsed: 0.003 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:73)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3115)
+	at AnswerRandomizerTest.rejectsFewerThanTwoAnswers(AnswerRandomizerTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
